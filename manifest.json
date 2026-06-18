@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Age Counter",
+  "version": "1.0",
+  "description": "Live age counter on every new tab.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage"]
+}
